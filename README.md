@@ -8,7 +8,7 @@ This project allows a user to input an audio recording, a key, and some harmoniz
 
 This project can kind of be divided into three main parts:
 
-- **Fundmanetal Tracker:** In order to harmonize a note, the fundamental frequency estimator first identifies the note being harmonized.
+- ** Fundamental Tracker:** To harmonize a note, the fundamental frequency estimator first identifies the note being harmonized.
 - **Phase Vocoder:** To harmonize the note, the phase vocoder shifts the pitch of a recording (or parts of a recording) by a given interval.
 - **Tonality System:** For the harmonies to make musical sense, we need a system to encode musical harmonies and key centers.
 
