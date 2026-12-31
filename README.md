@@ -4,6 +4,8 @@
 
 This project allows a user to input an audio recording, a key, and some harmonization parameters. It outputs a harmonized version of the recording.
 
+You can use the harmonizer in the harmonizer.ipynb notebook by calling the harmonize function. Specify a key and harmonization array (see notes.ipynb, or create your own array).
+
 ## how it works
 
 This project can kind of be divided into three main parts:
